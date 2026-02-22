@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sahil Sharma | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        :root {
+            --primary: #2563eb;
+            --dark: #111827;
+            --gray: #6b7280;
+            --light: #f3f4f6;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: #ffffff;
+            color: var(--dark);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        header img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid white;
+            margin-bottom: 20px;
+        }
+
+        header h1 {
+            font-size: 2rem;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            font-size: 1rem;
+            opacity: 0.9;
+        }
+
+        nav {
+            background: white;
+            position: sticky;
+            top: 0;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 15px;
+            border-bottom: 1px solid #eee;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: var(--primary);
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 1000px;
+            margin: auto;
+        }
+
+        h2 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .card {
+            background: var(--light);
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: var(--primary);
+            color: white;
+            padding: 8px 14px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f9fafb;
+            font-size: 0.9rem;
+            color: var(--gray);
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.6rem;
+            }
+
+            nav {
+                flex-wrap: wrap;
+            }
+
+            section {
+                padding: 40px 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <img src="your-photo.jpg" alt="Your Photo Placeholder">
+    <h1>Sahil Sharma</h1>
+    <p>Content Creator | AI Enthusiast | Aspiring Digital Entrepreneur</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About</h2>
+    <div class="card">
+        <p>
+            Motivated and tech-curious individual from India with strong interest in AI tools,
+            digital content creation, and online business growth. Passionate about building
+            scalable YouTube channels and exploring global digital opportunities through
+            faceless content strategies and AI-powered workflows.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-list">
+        <div class="skill">AI Tools Usage</div>
+        <div class="skill">YouTube Shorts Strategy</div>
+        <div class="skill">Content Planning</div>
+        <div class="skill">Prompt Engineering</div>
+        <div class="skill">Basic Photo Editing</div>
+        <div class="skill">Digital Growth Strategy</div>
+        <div class="skill">Research & Optimization</div>
+        <div class="skill">Creative Thinking</div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2>Experience</h2>
+    <div class="card">
+        <h3>YouTube Channel Development (Independent)</h3>
+        <p><strong>Role:</strong> Founder & Content Strategist</p>
+        <p>
+            Planning and building a faceless YouTube brand focused on international audience reach.
+            Responsible for niche research, branding strategy, content structure, AI-based script
+            creation, and optimization for viral short-form content.
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Cash Mind AI (YouTube Brand Concept)</h3>
+        <p>
+            Developed branding concept, naming strategy, and positioning plan for an AI-driven
+            faceless content channel targeting foreign markets. Focused on monetization models,
+            algorithm growth strategies, and scalable content systems.
+        </p>
+        <p><strong>Link:</strong> <a href="#" target="_blank">Add YouTube Link Here</a></p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <div class="card">
+        <p><strong>Email:</strong> your-email@example.com</p>
+        <p><strong>Location:</strong> Gurgaon, India</p>
+        <p><strong>LinkedIn:</strong> <a href="#" target="_blank">Add LinkedIn Profile</a></p>
+        <p><strong>YouTube:</strong> <a href="#" target="_blank">Add Channel Link</a></p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Sahil Sharma | Built with HTML & CSS
+</footer>
+
+</body>
+      </html>
